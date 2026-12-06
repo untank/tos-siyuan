@@ -1,0 +1,35 @@
+services:
+  siyuan:
+    image: b3log/siyuan:v3.8.12
+    container_name: siyuan
+    restart: unless-stopped
+    ports:
+      - "18091:6806"
+    user: "1000:1000"
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        mkdir -p /siyuan/workspace/conf
+        if [ ! -s /siyuan/workspace/conf/access_auth_code.txt ]; then
+          od -An -tx1 -N16 /dev/urandom | tr -d ' \n' > /siyuan/workspace/conf/access_auth_code.txt
+          chmod 600 /siyuan/workspace/conf/access_auth_code.txt
+          echo "SiYuan access auth code (first start): $$(cat /siyuan/workspace/conf/access_auth_code.txt)"
+        fi
+        export SIYUAN_ACCESS_AUTH_CODE="$$(cat /siyuan/workspace/conf/access_auth_code.txt)"
+        exec /opt/siyuan/kernel --workspace=/siyuan/workspace serve
+    environment:
+      - "TZ=Asia/Shanghai"
+      - "HOME=/siyuan/workspace"
+    volumes:
+      - "/Volume1/DockerAppData/siyuan/workspace:/siyuan/workspace"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -S -O /dev/null http://127.0.0.1:6806/ 2>&1 | grep -Eq 'HTTP/.* (200|401)' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+x-app-meta:
+  web:
+    port: 18091
+    protocol: http

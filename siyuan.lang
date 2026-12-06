@@ -1,0 +1,207 @@
+[zh-cn]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan 是一款隐私优先的个人知识管理系统，采用本地优先架构：支持 Markdown 所见即所得、块级引用与双向链接、PDF 标注、知识图谱和文档树/大纲，所有笔记与附件保存在本地工作空间。适合搭建个人 Wiki、读书笔记和长期知识库。"
+release_note = "首个版本：基于 Docker Hub 官方镜像 b3log/siyuan:v3.8.12，以非 root（UID/GID 1000）单容器运行。支持 Markdown 所见即所得、块级引用、PDF 标注与知识图谱。工作空间保存在 DockerAppData/siyuan/workspace，首次启动自动生成访问授权码。"
+important = "需要 DockerEngine（缺失时应用中心会自动安装）。工作空间保存在 DockerAppData/siyuan/workspace，目录需对 UID/GID 1000 可写。首次启动会在 workspace/conf/access_auth_code.txt 生成访问授权码，登录时填写；修改该文件后重启容器即可更换。Docker 版仅支持浏览器访问，不支持桌面/移动客户端、PDF/HTML/Word 导出和 Markdown 文件导入。暴露公网前请配置带 TLS 的反向代理。"
+
+[zh-hk]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan 是一款隐私优先的个人知识管理系统，采用本地优先架构：支持 Markdown 所见即所得、块级引用与双向链接、PDF 标注、知识图谱和文档树/大纲，所有笔记与附件保存在本地工作空间。适合搭建个人 Wiki、读书笔记和长期知识库。"
+release_note = "首个版本：基于 Docker Hub 官方镜像 b3log/siyuan:v3.8.12，以非 root（UID/GID 1000）单容器运行。支持 Markdown 所见即所得、块级引用、PDF 标注与知识图谱。工作空间保存在 DockerAppData/siyuan/workspace，首次启动自动生成访问授权码。"
+important = "需要 DockerEngine（缺失时应用中心会自动安装）。工作空间保存在 DockerAppData/siyuan/workspace，目录需对 UID/GID 1000 可写。首次启动会在 workspace/conf/access_auth_code.txt 生成访问授权码，登录时填写；修改该文件后重启容器即可更换。Docker 版仅支持浏览器访问，不支持桌面/移动客户端、PDF/HTML/Word 导出和 Markdown 文件导入。暴露公网前请配置带 TLS 的反向代理。"
+
+[en-us]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[ko-kr]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[ja-jp]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[de-de]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[fr-fr]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[it-it]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[es-es]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[hu-hu]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[pl-pl]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[tr-tr]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[ru-ru]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[pt-pt]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[cs-cz]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[da-dk]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[nl-nl]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[nb-no]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[sv-se]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[el-gr]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[ro-ro]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[th-th]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[vi-vn]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[id-id]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[ar-sa]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
+
+[he-il]
+name = "SiYuan"
+auth = "Lesmor"
+version = "3.8.12-1"
+descript = "SiYuan is a privacy-first personal knowledge management system with a local-first architecture. It supports Markdown WYSIWYG editing, fine-grained block references and bidirectional links, PDF annotation, a knowledge graph, and document outlines. Notes and assets stay in the local workspace, making it suitable for a personal wiki, reading notes, and a long-term knowledge base."
+release_note = "First release: official image b3log/siyuan:v3.8.12, running as a single non-root container (UID/GID 1000). Markdown WYSIWYG, block references, PDF annotation and knowledge graph. Workspace: DockerAppData/siyuan/workspace. A random access auth code is generated on first start."
+important = "DockerEngine required. Workspace: DockerAppData/siyuan/workspace, writable by UID/GID 1000. An access auth code is generated on first start at workspace/conf/access_auth_code.txt. Enter it at login. Edit the file and restart the container to change it. The Docker edition is browser-only: desktop/mobile clients, PDF/HTML/Word export and Markdown file import are not available. Use a TLS reverse proxy before exposing it online."
